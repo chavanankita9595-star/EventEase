@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.log
+
+backend/startup-log.txt
+
+backend/src/main/resources/application.properties
+backend/startup-log.txt
+
+backend/application-backup.properties
