@@ -1,16 +1,29 @@
+# Frontend
 node_modules/
 dist/
+
+# Backend
 target/
+backend/startup-log.txt
+backend/startup-error.txt
+backend/application-backup.properties
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Keep local backend configuration private
+backend/src/main/resources/application.properties
+
+# IDE files
 .idea/
 .vscode/
+*.iml
+
+# Logs
 *.log
 
-backend/startup-log.txt
-
-backend/src/main/resources/application.properties
-backend/startup-log.txt
-
-backend/application-backup.properties
+# Operating system
+.DS_Store
+Thumbs.db
