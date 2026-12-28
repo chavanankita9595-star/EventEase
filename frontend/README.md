@@ -1,16 +1,53 @@
-# React + Vite
+# 🎟️ EventEase - Event Booking Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Project Overview
 
-Currently, two official plugins are available:
+EventEase is a full-stack web application developed to make event discovery and ticket booking easy.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Users can register, log in, explore events, book tickets, view booking history, and cancel bookings.
 
-## React Compiler
+Administrators can manage events, users, and bookings through an admin dashboard.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+### 👤 User Module
+- User Registration
+- User Login
+- JWT Authentication
+- Browse Events
+- Search and Filter Events
+- Book Event Tickets
+- View Booking History
+- Cancel Bookings
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🛠️ Admin Module
+- Admin Dashboard
+- Manage Events
+- View Registered Users
+- Manage Bookings
+
+## 💻 Technologies Used
+
+- React.js - Frontend
+- Java - Backend Programming
+- Spring Boot - Backend Framework
+- MySQL - Database
+- XAMPP - Local Database Environment
+- REST API - Frontend and Backend Communication
+- JWT - Authentication
+- Maven - Backend Build Tool
+- Git and GitHub - Version Control
+
+## 🏗️ Project Architecture
+
+```text
+User
+  |
+  v
+React.js Frontend
+  |
+  v
+Spring Boot Backend
+  |
+  v
+MySQL Database (XAMPP)

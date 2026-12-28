@@ -99,11 +99,33 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
 
                         SecurityContextHolder.getContext()
                                 .setAuthentication(authentication);
+
+                        System.out.println(
+                                "JWT AUTHENTICATION SUCCESS: "
+                                + email + " | ROLE_" + role
+                        );
+
+                    } else {
+                        System.err.println(
+                                "JWT AUTHENTICATION FAILED: Invalid token"
+                        );
                     }
+
+                } else {
+                    System.err.println(
+                            "JWT AUTHENTICATION FAILED: User not found"
+                    );
                 }
             }
 
         } catch (Exception exception) {
+
+            System.err.println(
+                    "JWT AUTHENTICATION ERROR: "
+                    + exception.getClass().getSimpleName()
+                    + " - " + exception.getMessage()
+            );
+
             SecurityContextHolder.clearContext();
         }
 
